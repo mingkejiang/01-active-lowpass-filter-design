@@ -2,7 +2,7 @@
 
 ## Given
 
-R = 1 k?
+R = 1 kΩ
 
 C = 100 nF
 
@@ -10,18 +10,18 @@ C = 100 nF
 
 The cutoff frequency is
 
-fc = 1 / (2?RC)
+fc = 1 / (2πRC)
 
 Substituting the component values
 
-fc = 1 / (2? � 1000 � 100 � 10^-9)
+fc = 1 / (2π × 1000 × 100 × 10^-9)
 
 fc = 1591.5 Hz
 
 ## Expected Results
 
-Cutoff Frequency ? 1.59 kHz
+Cutoff Frequency ≈ 1.59 kHz
 
 Gain at cutoff = -3 dB
 
-Phase at cutoff = -45�
+Phase at cutoff = -45°

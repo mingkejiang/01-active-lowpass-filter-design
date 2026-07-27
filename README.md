@@ -202,8 +202,6 @@ The LTspice simulation closely matches the theoretical analysis. The simulated c
 
 ## Discussion
 
-## Discussion
-
 The theoretical calculations, LTspice simulations, and Python analysis are in close agreement, confirming the expected performance of the filter. This project demonstrates the complete engineering workflow from circuit analysis to simulation and numerical verification.
 
 Hardware implementation and experimental validation remain part of future work.
